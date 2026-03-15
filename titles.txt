@@ -1,0 +1,11 @@
+0. Accommodation Type
+1. Would Use RidePod? (by accommodation)
+2. Travel Frequency &amp; Spend per Trip
+3. Why Students Travel Off-Campus (Multi-Select)
+4. Key Challenges — Lollipop Chart
+5. Current Transport Mode
+6. Correlation Matrix — Key Survey Variables
+7. Solve Score by Travel Frequency (Box + Jitter)
+8. Solve Score Distribution by Adoption Intent (Violin)
+9. Adoption Intent vs Spend Bracket (100% Stacked)
+10. Demand Signal — Frequency × Adoption Heatmap + Score Distribution

@@ -1,0 +1,382 @@
+{
+  "acc": {
+    "labels": [
+      "On-Campus Hostel",
+      "Off-Campus Accomodation",
+      "Day Scholar"
+    ],
+    "values": [
+      28,
+      7,
+      1
+    ]
+  },
+  "intent_stay": {
+    "categories": [
+      "Maybe",
+      "No",
+      "Yes"
+    ],
+    "traces": {
+      "Day Scholar": [
+        0,
+        1,
+        0
+      ],
+      "Off-Campus Accomodation": [
+        4,
+        2,
+        1
+      ],
+      "On-Campus Hostel": [
+        2,
+        2,
+        24
+      ]
+    }
+  },
+  "freq": {
+    "x": [
+      16,
+      0,
+      4,
+      0
+    ],
+    "y": [
+      "Daily",
+      "Few times week",
+      "Once a week",
+      "Monthly/Rarely"
+    ]
+  },
+  "spend": {
+    "x": [
+      "\u20b90",
+      "\u20b950-100",
+      "\u20b9100-200",
+      ">\u20b9200"
+    ],
+    "y": [
+      0,
+      0,
+      0,
+      4
+    ]
+  },
+  "reasons": {
+    "x": [
+      26,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "y": [
+      "Food & Cafes",
+      "Groceries",
+      "Leisure/Social",
+      "I live outside the campus",
+      "cannot sleep on campus",
+      "i live off campus.",
+      "I will not tell",
+      "To go home"
+    ]
+  },
+  "challenges": {
+    "x": [
+      20,
+      7,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "y": [
+      "No Transport",
+      "High Cost",
+      "Time Required",
+      "There is no problem",
+      "ntng",
+      "Friends' Dep.",
+      "Weather",
+      "No",
+      "None"
+    ]
+  },
+  "mode": {
+    "x": [
+      21,
+      8,
+      5,
+      1,
+      1
+    ],
+    "y": [
+      "Walking",
+      "Own Bike",
+      "Auto/Cab",
+      "4-Wheeler",
+      "Borrow Veh."
+    ]
+  },
+  "corr": {
+    "z": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "x": [
+      "Travel Freq",
+      "Spend/Trip",
+      "Adoption Intent",
+      "Solve Score"
+    ],
+    "y": [
+      "Travel Freq",
+      "Spend/Trip",
+      "Adoption Intent",
+      "Solve Score"
+    ]
+  },
+  "box": [
+    {
+      "x": [
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily",
+        "Daily"
+      ],
+      "y": [
+        5.0,
+        3.0,
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        5.0,
+        1.0,
+        1.0,
+        4.0,
+        1.0,
+        3.0,
+        5.0,
+        5.0,
+        4.0,
+        1.0
+      ],
+      "name": "Daily"
+    },
+    {
+      "x": [
+        "Once a week",
+        "Once a week",
+        "Once a week",
+        "Once a week"
+      ],
+      "y": [
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "name": "Once a week"
+    }
+  ],
+  "violin": [
+    {
+      "x": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      "y": [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        5.0,
+        5.0,
+        2.0,
+        1.0,
+        3.0,
+        4.0,
+        4.0,
+        1.0,
+        3.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "name": "Yes"
+    },
+    {
+      "x": [
+        "Maybe",
+        "Maybe",
+        "Maybe",
+        "Maybe",
+        "Maybe",
+        "Maybe"
+      ],
+      "y": [
+        5.0,
+        3.0,
+        2.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      "name": "Maybe"
+    },
+    {
+      "x": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "y": [
+        1.0,
+        1.0,
+        1.0,
+        3.0,
+        1.0
+      ],
+      "name": "No"
+    }
+  ],
+  "stacked": {
+    "x": [
+      "\u20b90",
+      "\u20b950\u2013100",
+      "\u20b9100\u2013200",
+      ">\u20b9200"
+    ],
+    "traces": {
+      "Yes": [
+        0.0,
+        0.0,
+        0.0,
+        75.0
+      ],
+      "Maybe": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "No": [
+        0.0,
+        0.0,
+        0.0,
+        25.0
+      ]
+    }
+  },
+  "heatmap": {
+    "z": [
+      [
+        9,
+        3,
+        4
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "x": [
+      "Yes",
+      "Maybe",
+      "No"
+    ],
+    "y": [
+      "Daily",
+      "Few times week",
+      "Once a week",
+      "Monthly/Rarely"
+    ]
+  }
+}
